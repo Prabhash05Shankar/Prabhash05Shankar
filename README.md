@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:7F52FF&height=200&section=header&text=Prabhash%20Shankar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mobile%20Developer%20%E2%80%A2%20Android%20%E2%80%A2%20Flutter%20%E2%80%A2%20React%20Native&descAlignY=56&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:7F52FF&height=200&section=header&text=Prabhash%20Shankar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20GenAI%20%26%20Agentic%20Apps&descAlignY=56&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=Kotlin-fueled+Android+Developer+%F0%9F%93%B1;Jetpack+Compose+%7C+Flutter+%7C+React+Native;Building+apps+people+love+to+scroll+%E2%9C%A8;Tech+writer+%E2%80%A2+Startup+dreamer+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=Android+Developer+%40+Ubuy+%F0%9F%93%B1;Kotlin+%7C+Flutter+%7C+Node.js+%7C+FastAPI;Building+GenAI+%26+agentic+apps+%F0%9F%A4%96;I+ship+complete+products%2C+end+to+end+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <p>
+  <a href="https://prabhash.site/"><img src="https://img.shields.io/badge/Portfolio-prabhash.site-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/shankar-prabhash/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Jaipur,_India-FF6F00?style=for-the-badge&logo=googlemaps&logoColor=white"/>
   <img src="https://komarev.com/ghpvc/?username=Prabhash05Shankar&style=for-the-badge&color=7F52FF&label=Profile+Views"/>
@@ -19,21 +20,29 @@
 ```kotlin
 data class Developer(
     val name: String = "Prabhash Shankar",
-    val role: String = "Mobile Developer @ Ocavior",
+    val role: String = "Android Developer @ Ubuy Inc.",
+    val alsoBuilds: List<String> = listOf("Full Stack Web", "GenAI & Agentic Apps"),
     val location: String = "Jaipur, India 🇮🇳",
-    val education: String = "MCA",
-    val primaryStack: List<String> = listOf("Kotlin", "Jetpack Compose", "Android SDK"),
-    val exploring: List<String> = listOf("Flutter", "React Native", "AI/ML"),
-    val alsoA: List<String> = listOf("Tech Writer ✍️", "Startup Dreamer 🚀", "Spiritual Soul 🧘"),
+    val education: List<String> = listOf("MCA, Amity University", "BCA, St. Hopkins College"),
+    val ships: List<String> = listOf(
+        "Mobile apps in Kotlin & Flutter",
+        "Backends in Node.js & Python FastAPI",
+        "Serverless web apps"
+    ),
     val darkMode: Boolean = true // always.
 )
 ```
 
-- 📱 I build **clean, fast, beautiful mobile apps**, from intern to full-time Android pro.
-- 🎨 I care about **UI/UX**: smooth scroll pickers, custom components and polished interactions.
-- 🏗️ Currently building **SaaS products** like a QR-based restaurant ordering platform.
-- ✍️ I write **developer articles** that are actually fun to read.
-- 🤖 Exploring **AI/ML**, one algorithm at a time.
+I ship **complete products**, from the mobile app to the backend to deployment. I work on Android for an app with **10L+ downloads**, built a **Flutter CRM** and led its **PostgreSQL migration** with CI/CD, and I use **multi-agent AI workflows** to deliver faster and better.
+
+---
+
+## 💼 Experience
+
+### 📱 Android Developer, **Ubuy Inc.** · *Jan 2024 – Present*
+- Build and maintain features on a global e-commerce Android app with **10L+ downloads** and a **4.2★ rating**, using Kotlin, MVVM, Clean Architecture and Dagger Hilt.
+- Reduced the crash rate from **0.85% to 0.45%** through Crashlytics analysis and root-cause fixes.
+- Migrated legacy Java modules to Kotlin (**~4–5 MB smaller app**), contributed to the **Compose migration**, and improved push click-through rate by **10–20%** with Firebase FCM.
 
 ---
 
@@ -41,26 +50,35 @@ data class Developer(
 
 <div align="center">
 
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=kotlin,java,dart,js,python,postgres&theme=dark" />
+
 **Mobile**
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=androidstudio,flutter,react,firebase&theme=dark" />
 
-**Web & Backend**
+**Backend & Web**
 
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,firebase,nodejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,redis,jest&theme=dark" />
 
-**Tools**
+**DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,gradle,figma,postman,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,cloudflare,vercel,gradle&theme=dark" />
 
 <br/>
 
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white)
-![Room](https://img.shields.io/badge/Room%20DB-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Hilt](https://img.shields.io/badge/Hilt-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![MVVM](https://img.shields.io/badge/MVVM-FF6F00?style=flat-square)
-![XML](https://img.shields.io/badge/XML%20Layouts-005FAD?style=flat-square&logo=xml&logoColor=white)
+![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-FF6F00?style=flat-square)
+![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-8A2BE2?style=flat-square)
+![Apify](https://img.shields.io/badge/Apify-97D700?style=flat-square&logo=apify&logoColor=black)
+![Firecrawl](https://img.shields.io/badge/Firecrawl-FF4500?style=flat-square)
+![Crashlytics](https://img.shields.io/badge/Crashlytics-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 </div>
 
@@ -68,38 +86,61 @@ data class Developer(
 
 ## 🚀 Featured Projects
 
+### 🔎 Lead Scraper: Automated B2B Lead Generation
+[![Live](https://img.shields.io/badge/Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://lead-scraper-dusky.vercel.app/)
+`Python` `FastAPI` `Apify` `Firecrawl` `Upstash Redis` `Vercel` `Claude AI`
+
+**1. Find businesses**
+- Searches **Google Maps** by keyword and location and pulls out emails, phone numbers and social links.
+- Uses **Apify + Firecrawl** with a free fallback fetcher, behind a **stateless Vercel serverless API**: long jobs return immediately and the browser polls for results.
+- Server-side auth, **per-IP rate limits** (Upstash Redis), API keys kept off the client, and **Excel reports**.
+
+**2. Find buyers** 🆕
+- Type what you sell (e.g. *"website developer"*) and it finds posts from people **asking for it** on **Reddit, LinkedIn, Facebook, Quora, Instagram and X**.
+- Labels each post as **buyer, seller or job ad** and gives each buyer a **score**.
+- Writes a **ready-to-send reply** for each buyer.
+- Works **free**; **Claude AI** is optional.
+
+---
+
+### 📊 Lead Scorer: Lead Prioritisation & Outreach Channel Recommender
+[![Live](https://img.shields.io/badge/Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://lead-scorer-phi.vercel.app/)
+`Python` `FastAPI` `Apify` `openpyxl` `JavaScript` `Vercel`
+
+- Scores uploaded leads (Excel/CSV) **0–100** with a **weighted model** (contactability, reputation, social reach) whose weights you can adjust live.
+- A **rule-based engine** recommends the **best outreach channel** for each lead (WhatsApp, call, email, Instagram, LinkedIn) and tells B2B from B2C.
+- Checks **Instagram/Facebook followers** via Apify with cost caps. Works hand in hand with Lead Scraper.
+
+---
+
+### 🧾 MasterBrains: CRM & Outreach Platform for Chartered Accountants
+`Flutter` `Dart` `Node.js` `Express` `PostgreSQL` `FCM` `Cloudflare Tunnel` `Gmail API`
+
+- Cross-platform **Flutter admin app** with **30+ screens** for searching, managing and contacting a database of CA profiles: filtered search, bulk selection, **role-based access** and team management.
+- **Bulk WhatsApp & email campaigns**, a conversation inbox, and **FCM push notifications** for incoming replies.
+- **Led the backend migration** from Azure Functions + MongoDB to **Express + PostgreSQL** (no ORM), with a MongoDB-to-SQL query layer and a field-by-field verified data migration.
+- Matched the old backend on a **~190-case Jest/Supertest** suite; self-hosted in production behind **Cloudflare Tunnel** with auto-deploy, pre-release tests and **automatic rollback**.
+
+---
+
+### More on GitHub
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🍽️ [DineFlow SaaS](https://github.com/Prabhash05Shankar/DineFlowSAAS)
-QR-based restaurant ordering SaaS. Customers scan, browse and order straight from the table.
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 [Password Manager](https://github.com/Prabhash05Shankar/PasswordManager)
-A secure, modern **Jetpack Compose** password manager with encrypted storage.
+#### 🔐 [Password Manager](https://github.com/Prabhash05Shankar/PasswordManager)
+A secure, modern **Jetpack Compose** password manager with encrypted storage and biometric unlock.
 
 `Kotlin` `Compose` `Encryption`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 💳 [Payment Solution](https://github.com/Prabhash05Shankar/payment_solution)
-Android payment integration built in Kotlin.
+#### 🍽️ [DineFlow SaaS](https://github.com/Prabhash05Shankar/DineFlowSAAS)
+QR-based restaurant ordering SaaS. Customers scan, browse and order straight from the table.
 
-`Kotlin` `Android`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 [Design Dev Showcase](https://github.com/Prabhash05Shankar/design-dev-showcase)
-A showcase of design and development work.
-
-`TypeScript`
+`SaaS` `QR Ordering`
 
 </td>
 </tr>
@@ -120,12 +161,21 @@ A showcase of design and development work.
 
 ---
 
+## 🎓 Education
+
+| Degree | Institution | Years |
+|---|---|---|
+| **Master of Computer Applications (MCA)** | Amity University, Jaipur | 2022 – 2024 |
+| **Bachelor of Computer Applications (BCA)** | St. Hopkins College, Bengaluru | 2019 – 2022 |
+
+---
+
 ## ⚡ Fun Facts
 
 - ☯️ Clean code, cleaner spiritual path. Happy to talk tech *or* the Bhagavad Gita.
 - ☕ Powered by caffeine and Dry Awla 🍇
 - 🐟 Keeping a Betta fish alive. Still going strong.
-- 🤖 Building an app that talks back to me (already halfway there).
+- 🤖 I build apps with AI agents, and apps that *are* AI agents.
 
 ---
 
@@ -135,7 +185,8 @@ A showcase of design and development work.
 
 Got a project idea, a code challenge, or just want to talk tech?
 
-<a href="https://www.linkedin.com/in/shankar-prabhash/"><img src="https://img.shields.io/badge/Let's%20Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://prabhash.site/"><img src="https://img.shields.io/badge/Visit%20my%20Portfolio-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/shankar-prabhash/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,100:3DDC84&height=120&section=footer" width="100%"/>
 

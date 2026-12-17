@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:7F52FF&height=200&section=header&text=Prabhash%20Shankar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20GenAI%20%26%20Agentic%20Apps&descAlignY=56&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:7F52FF&height=200&section=header&text=Prabhash%20Shankar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20GenAI%20%26amp%3B%20Agentic%20Apps&descAlignY=56&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=Android+Developer+%40+Ubuy+%F0%9F%93%B1;Kotlin+%7C+Flutter+%7C+Node.js+%7C+FastAPI;Building+GenAI+%26+agentic+apps+%F0%9F%A4%96;I+ship+complete+products%2C+end+to+end+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
@@ -86,6 +86,16 @@ I ship **complete products**, from the mobile app to the backend to deployment. 
 
 ## 🚀 Featured Projects
 
+### 🏍️ [RideLink](https://github.com/Prabhash05Shankar/ridelink): DIY Android Auto-style Dashboard for Bikes 🆕
+`Kotlin` `Android` `OpenStreetMap` `Bluetooth` `Notification Listener`
+
+- An **Android Auto-style riding screen**: live map with **turn-by-turn navigation** on 2/3, current song and live notifications on 1/3.
+- **Glove-friendly and sunlight-readable**, with music control, calls and messages while riding.
+- Works on **one phone**, or **two phones** (one mounted, one in the pocket or with the pillion) that find each other and connect automatically.
+- Maps, routing and search use **free OpenStreetMap services**: no API keys.
+
+---
+
 ### 🔎 Lead Scraper: Automated B2B Lead Generation
 [![Live](https://img.shields.io/badge/Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://lead-scraper-dusky.vercel.app/)
 `Python` `FastAPI` `Apify` `Firecrawl` `Upstash Redis` `Vercel` `Claude AI`
@@ -141,6 +151,19 @@ A secure, modern **Jetpack Compose** password manager with encrypted storage and
 QR-based restaurant ordering SaaS. Customers scan, browse and order straight from the table.
 
 `SaaS` `QR Ordering`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🩺 [droid-doctor](https://github.com/Prabhash05Shankar/droid-doctor)
+Crash triage for Android, built for AI coding agents. An **MCP server + CLI** that retraces R8 crashes with `mapping.txt`, groups duplicates and points to the culprit line.
+
+`Kotlin` `MCP` `Android`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
